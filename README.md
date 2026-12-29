@@ -187,9 +187,9 @@ Useful while working on the scene:
 minato/
 ├── index.html
 ├── resume.pdf            ← downloaded as G-Surya-Teja-Resume.pdf
-├── og-image.jpg          ← 1200×630 social card: the ship logo over the harbour at night
-├── favicon.svg           ← a ship whose sails and masts spell BNK
-├── apple-touch-icon.png  ← 180×180, the same ship under the moon
+├── og-image.jpg          ← 1200×630 social card: not used yet; replace before linking it
+├── favicon.svg           ← a ship under sail
+├── apple-touch-icon.png  ← 180×180, the same ship
 ├── PROMPT.md
 ├── README.md
 └── minato-assets/
